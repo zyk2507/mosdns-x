@@ -22,7 +22,7 @@ require (
 	github.com/stretchr/testify v1.11.1
 	gitlab.com/go-extension/http v0.0.0-20251006175957-3113a1e48242
 	gitlab.com/go-extension/tls v0.0.0-20251008095944-734361d3ce95
-	go.uber.org/zap v1.27.0
+	go.uber.org/zap v1.27.1
 	go4.org/netipx v0.0.0-20231129151722-fdeea329fbba
 	golang.org/x/exp v0.0.0-20251002181428-27f1f14c8bb9
 	golang.org/x/net v0.46.0
